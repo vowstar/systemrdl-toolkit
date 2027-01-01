@@ -1,8 +1,8 @@
 # SystemRDL compiler for semantic validation and testing
-systemrdl-compiler==1.32.2
+systemrdl-compiler==1.33.0
 
 # Code formatting for documentation quality
-black==26.5.1
-flake8==7.4.1
+black==26.12.0
+flake8==7.5.0
 isort==6.1.0
-pymarkdownlnt==0.9.40
+pymarkdownlnt==0.9.43
